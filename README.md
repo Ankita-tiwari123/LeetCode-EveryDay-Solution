@@ -8,6 +8,7 @@ This May contain everyday Leetcode problem from the date 29 of june 2026
 | ------- |
 | [0001-two-sum](https://github.com/Ankita-tiwari123/LeetCode-EveryDay-Solution/tree/master/0001-two-sum) |
 | [0027-remove-element](https://github.com/Ankita-tiwari123/LeetCode-EveryDay-Solution/tree/master/0027-remove-element) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Ankita-tiwari123/LeetCode-EveryDay-Solution/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Hash Table
 |  |
 | ------- |
@@ -21,4 +22,8 @@ This May contain everyday Leetcode problem from the date 29 of june 2026
 |  |
 | ------- |
 | [0027-remove-element](https://github.com/Ankita-tiwari123/LeetCode-EveryDay-Solution/tree/master/0027-remove-element) |
+## Prefix Sum
+|  |
+| ------- |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Ankita-tiwari123/LeetCode-EveryDay-Solution/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 <!---LeetCode Topics End-->
