@@ -8,11 +8,13 @@ This May contain everyday Leetcode problem from the date 29 of june 2026
 | ------- |
 | [0001-two-sum](https://github.com/Ankita-tiwari123/LeetCode-EveryDay-Solution/tree/master/0001-two-sum) |
 | [0027-remove-element](https://github.com/Ankita-tiwari123/LeetCode-EveryDay-Solution/tree/master/0027-remove-element) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Ankita-tiwari123/LeetCode-EveryDay-Solution/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/Ankita-tiwari123/LeetCode-EveryDay-Solution/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Hash Table
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Ankita-tiwari123/LeetCode-EveryDay-Solution/tree/master/0001-two-sum) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Ankita-tiwari123/LeetCode-EveryDay-Solution/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Math
 |  |
 | ------- |
@@ -30,9 +32,14 @@ This May contain everyday Leetcode problem from the date 29 of june 2026
 ## String
 |  |
 | ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Ankita-tiwari123/LeetCode-EveryDay-Solution/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3894-traffic-signal-color](https://github.com/Ankita-tiwari123/LeetCode-EveryDay-Solution/tree/master/3894-traffic-signal-color) |
 ## Simulation
 |  |
 | ------- |
 | [3894-traffic-signal-color](https://github.com/Ankita-tiwari123/LeetCode-EveryDay-Solution/tree/master/3894-traffic-signal-color) |
+## Counting
+|  |
+| ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Ankita-tiwari123/LeetCode-EveryDay-Solution/tree/master/2053-kth-distinct-string-in-an-array) |
 <!---LeetCode Topics End-->
