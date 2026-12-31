@@ -42,4 +42,8 @@ This May contain everyday Leetcode problem from the date 29 of june 2026
 |  |
 | ------- |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Ankita-tiwari123/LeetCode-EveryDay-Solution/tree/master/2053-kth-distinct-string-in-an-array) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/Ankita-tiwari123/LeetCode-EveryDay-Solution/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
