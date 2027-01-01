@@ -46,4 +46,12 @@ This May contain everyday Leetcode problem from the date 29 of june 2026
 |  |
 | ------- |
 | [1791-find-center-of-star-graph](https://github.com/Ankita-tiwari123/LeetCode-EveryDay-Solution/tree/master/1791-find-center-of-star-graph) |
+## Binary Search
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Ankita-tiwari123/LeetCode-EveryDay-Solution/tree/master/0278-first-bad-version) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Ankita-tiwari123/LeetCode-EveryDay-Solution/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
